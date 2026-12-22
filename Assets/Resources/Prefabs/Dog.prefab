@@ -10,6 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 6542823697474877763}
   - component: {fileID: 1707533700264949614}
+  - component: {fileID: -9138152095946653323}
+  - component: {fileID: 2699370163048006907}
   m_Layer: 0
   m_Name: Dog
   m_TagString: Untagged
@@ -54,6 +56,46 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.51818097, y: 1.3883318, z: 1.7982373}
   m_Center: {x: -0.0035956502, y: 0.6616022, z: 0.22652677}
+--- !u!114 &-9138152095946653323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 128338447707638503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 061eff3e427d17a40b2dffa28196d143, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _speed: 300
+--- !u!54 &2699370163048006907
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 128338447707638503}
+  serializedVersion: 4
+  m_Mass: 0.0000001
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &8439699470858689794
 GameObject:
   m_ObjectHideFlags: 0
@@ -78,14 +120,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8439699470858689794}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 7, y: 7, z: 7}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5326872356763479602}
   m_Father: {fileID: 6542823697474877763}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!1001 &5649311986454972889
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -150,6 +192,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Dog
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: bd1ca8c7f0eab9e438e483d83cd6c731, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 2221cd4f0bba19d41a490e6776765638, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

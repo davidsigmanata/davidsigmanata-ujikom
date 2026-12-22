@@ -1,0 +1,11 @@
+- player movement ke kiri dan kanan
+- player shoot item
+- game manager - animal spawn (random)
+- item destroy animal
+- animal melewati player
+
+- timer system
+- score system
+- game over system
+- pause system
+- go to main menu

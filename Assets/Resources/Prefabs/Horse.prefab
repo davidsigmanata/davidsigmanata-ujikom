@@ -10,6 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 8557817909243747988}
   - component: {fileID: 4867505358942255959}
+  - component: {fileID: -7435619487119372529}
+  - component: {fileID: -4889988914958199212}
   m_Layer: 0
   m_Name: Horse
   m_TagString: Untagged
@@ -54,6 +56,46 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.6835815, y: 2.2225256, z: 2.488605}
   m_Center: {x: 0, y: 1.093082, z: 0.32720542}
+--- !u!114 &-7435619487119372529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4020134172968585552}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 061eff3e427d17a40b2dffa28196d143, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _speed: 300
+--- !u!54 &-4889988914958199212
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4020134172968585552}
+  serializedVersion: 4
+  m_Mass: 0.0000001
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &8090849822979655515
 GameObject:
   m_ObjectHideFlags: 0
@@ -78,14 +120,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8090849822979655515}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.06, y: 0.06, z: 0.06}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4460389512539412985}
   m_Father: {fileID: 8557817909243747988}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!1001 &4209957301852274194
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -150,6 +192,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Horse
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 4b3cf8353ced51148982cf721c363fb1, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: d100cb57044badb429a12db327609b2e, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

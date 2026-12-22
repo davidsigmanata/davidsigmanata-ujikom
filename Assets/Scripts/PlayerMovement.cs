@@ -1,11 +1,15 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using System;
 
 public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] float _speed = 350;
-    [SerializeField] GameObject _food;
+    [SerializeField] GameObject _foodPrefab;
+    [SerializeField] AudioSource _audioSourceShoot;
+
+    public static event Action OnShowPausePanel;
     // Start is called before the first frame update
     void Start()
     {
@@ -27,7 +31,14 @@ public class PlayerMovement : MonoBehaviour
 
         if (Input.GetMouseButtonDown(0))
         {
-            GameObject __instantiateObj = Instantiate(_food, transform.position, transform.rotation);
+            GameObject __instantiateObj = Instantiate(_foodPrefab, transform.position, transform.rotation);
+            _audioSourceShoot.Stop();
+            _audioSourceShoot.Play();
+        }
+
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            OnShowPausePanel?.Invoke();
         }
     }
 }
