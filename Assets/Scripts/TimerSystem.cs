@@ -10,6 +10,7 @@ public class TimerSystem : MonoBehaviour
     [SerializeField] GameObject _cameraTwo;
     [SerializeField] float _timer = 60f;
     [SerializeField] TextMeshProUGUI _txtTimer;
+    [SerializeField] PlayerMovement _player;
     bool _isGameOver = false;
 
     public static event Action OnGameOver;
@@ -35,6 +36,7 @@ public class TimerSystem : MonoBehaviour
                 _cameraOne.SetActive(false);
                 _cameraTwo.SetActive(true);
                 OnGameOver?.Invoke();
+                _player.PlayAnimation("GameOver");
             }
         }
     }

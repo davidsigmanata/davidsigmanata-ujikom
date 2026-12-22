@@ -8,12 +8,15 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float _speed = 350;
     [SerializeField] GameObject _foodPrefab;
     [SerializeField] AudioSource _audioSourceShoot;
+    [SerializeField] Animator _animator;
+
+    int _anim_GameOver;
 
     public static event Action OnShowPausePanel;
     // Start is called before the first frame update
     void Start()
     {
-        
+        _anim_GameOver = Animator.StringToHash("Base Layer.GameOver");
     }
 
     // Update is called once per frame
@@ -40,5 +43,13 @@ public class PlayerMovement : MonoBehaviour
         {
             OnShowPausePanel?.Invoke();
         }
+    }
+
+    public void PlayAnimation(string _animation)
+    {
+        Debug.Log(
+            "play anim"
+        );
+        _animator.Play(_anim_GameOver, 0 , 0f);
     }
 }

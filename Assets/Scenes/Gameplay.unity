@@ -656,6 +656,7 @@ Transform:
   - {fileID: 385040588}
   - {fileID: 1340802795}
   - {fileID: 1576295724}
+  - {fileID: 1887644984}
   m_Father: {fileID: 1783684912}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &382893622
@@ -1905,7 +1906,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 963194225}
-  m_Enabled: 1
+  m_Enabled: 0
 --- !u!20 &963194227
 Camera:
   m_ObjectHideFlags: 0
@@ -2984,8 +2985,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _cameraOne: {fileID: 963194225}
   _cameraTwo: {fileID: 1415064642}
-  _timer: 1
+  _timer: 60
   _txtTimer: {fileID: 382893624}
+  _player: {fileID: 2083336011}
 --- !u!1 &1576295723
 GameObject:
   m_ObjectHideFlags: 0
@@ -3398,6 +3400,46 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1887644983
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1887644984}
+  - component: {fileID: 1887644985}
+  m_Layer: 0
+  m_Name: AUDIO LISTENER
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1887644984
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1887644983}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 352025289}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!81 &1887644985
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1887644983}
+  m_Enabled: 1
 --- !u!1 &1917809916
 GameObject:
   m_ObjectHideFlags: 0
@@ -3526,6 +3568,22 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &2083336011 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3845782040441385433, guid: 6cc59c6b5d8146846bf5a022e7149554, type: 3}
+  m_PrefabInstance: {fileID: 5448189396126412661}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41b12ff8889979c438276ca6d54e2a74, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!95 &2083336012 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 4977520874248393451, guid: 6cc59c6b5d8146846bf5a022e7149554, type: 3}
+  m_PrefabInstance: {fileID: 5448189396126412661}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2083336013 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 888520004374200132, guid: 6cc59c6b5d8146846bf5a022e7149554, type: 3}
@@ -3591,6 +3649,10 @@ PrefabInstance:
       propertyPath: _food
       value: 
       objectReference: {fileID: 5583794790900465734, guid: 0a30b44c27ea2e244a86f3e392dd5e04, type: 3}
+    - target: {fileID: 3845782040441385433, guid: 6cc59c6b5d8146846bf5a022e7149554, type: 3}
+      propertyPath: _animator
+      value: 
+      objectReference: {fileID: 2083336012}
     - target: {fileID: 3845782040441385433, guid: 6cc59c6b5d8146846bf5a022e7149554, type: 3}
       propertyPath: _foodPrefab
       value: 
