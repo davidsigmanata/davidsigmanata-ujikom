@@ -1,9 +1,14 @@
 fileFormatVersion: 2
-guid: d8dcd9cdff4e98940bc0e1e681244394
+guid: 4b3cf8353ced51148982cf721c363fb1
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert1
+    second: {fileID: 2100000, guid: 363195988e080da4ba5c737f846dcfd3, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -33,11 +38,11 @@ ModelImporter:
     extraUserProperties: []
     clipAnimations:
     - serializedVersion: 16
-      name: Walk
-      takeName: Horse_Rig_SHJntGrp|Horse_Rig_SHJntGrp|Take 001|BaseLayer
-      internalID: -4709847826390605136
-      firstFrame: 30
-      lastFrame: 60
+      name: Run
+      takeName: Horse_Rig_SHJntGrp|Horse_Rig_SHJntGrp|Take 001|BaseLayer.001
+      internalID: 8425542160673139225
+      firstFrame: 5
+      lastFrame: 25
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
@@ -64,7 +69,7 @@ ModelImporter:
     isReadable: 0
   meshes:
     lODScreenPercentages: []
-    globalScale: 1
+    globalScale: 100
     meshCompression: 0
     addColliders: 0
     useSRGBMaterialColor: 1
@@ -119,7 +124,7 @@ ModelImporter:
     armStretch: 0.05
     legStretch: 0.05
     feetSpacing: 0
-    globalScale: 1
+    globalScale: 100
     rootMotionBoneName: 
     hasTranslationDoF: 0
     hasExtraRoot: 0
@@ -128,7 +133,7 @@ ModelImporter:
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
-  avatarSetup: 0
+  avatarSetup: 1
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1
   importBlendShapeDeformPercent: 1
   remapMaterialsIfMaterialImportModeIsNone: 0
